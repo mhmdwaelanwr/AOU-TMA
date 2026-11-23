@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceLanguage": "en",
-  "exportedAt": "2026-11-16T11:31:21.992269+00:00",
+  "exportedAt": "2026-11-23T12:56:38.064486+00:00",
   "facultyCount": 6,
   "courseRecordCount": 800,
   "faculties": [
@@ -3497,7 +3497,7 @@
     {
       "courseCode": "EFL529",
       "courseTitle": "Proposal Prep.",
-      "preRequisite": "Completion of 32 credits from the compulsory modules",
+      "preRequisite": "EFL501, EFL502",
       "creditHours": 4,
       "creditHoursRaw": "4",
       "courseDescription": "This course is designed to equip students with the skills needed to develop and structure a research proposal on a topic of their choice. Students will receive guidance in planning, designing, and organizing their proposals while beginning to review relevant literature, applying the knowledge gained in the Research Methods Module (EFL502). The course also emphasizes the responsible and ethical use of artificial intelligence (AI) tools to support literature searches, reference management, initial data exploration, and drafting, helping students integrate technology effectively into the research planning process.",
